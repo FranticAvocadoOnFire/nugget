@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173324"/>
+      <stop offset="1" stop-color="#0a1a11"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- rounded-square app background -->
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#bg)"/>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="none" stroke="#2f6b45" stroke-width="2"/>
+
+  <!-- soft shadow under the gem -->
+  <ellipse cx="64" cy="112" rx="27" ry="4.5" fill="#000000" opacity="0.35"/>
+
+  <!-- faceted green gem (nugget) -->
+  <g stroke="#0a2e1c" stroke-width="2" stroke-linejoin="round">
+    <!-- table (top face) -->
+    <polygon points="36,42 92,42 78,60 50,60" fill="#46d97e"/>
+    <!-- crowns -->
+    <polygon points="36,42 50,60 22,60" fill="#34c36a"/>
+    <polygon points="92,42 106,60 78,60" fill="#27ae60"/>
+    <!-- pavilions -->
+    <polygon points="22,60 50,60 64,104" fill="#22995a"/>
+    <polygon points="50,60 78,60 64,104" fill="#35c26e"/>
+    <polygon points="78,60 106,60 64,104" fill="#1b7a47"/>
+  </g>
+  <!-- light sheen over the whole stone -->
+  <polygon points="36,42 92,42 106,60 64,104 22,60" fill="url(#sheen)"/>
+
+  <!-- highlight + sparkle -->
+  <ellipse cx="47" cy="51" rx="8" ry="3" fill="#ffffff" opacity="0.55" transform="rotate(-18 47 51)"/>
+  <path d="M92 24 L94.2 30.8 L101 33 L94.2 35.2 L92 42 L89.8 35.2 L83 33 L89.8 30.8 Z" fill="#dcffe9" opacity="0.95"/>
+</svg>

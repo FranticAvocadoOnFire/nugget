@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Nugget Software
+GenericName=Package Manager
+Comment=Install, remove and update packages — also search, clone and build from GitHub
+Exec=nugget
+Icon=org.greennugget.Software
+Terminal=false
+StartupWMClass=org.greennugget.Software
+Categories=System;Settings;PackageManager;
+Keywords=package;pacman;install;remove;update;github;
